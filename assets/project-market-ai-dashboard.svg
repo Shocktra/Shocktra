@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="150" viewBox="0 0 415 150" role="img" aria-label="market-ai-dashboard" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<style>
+.glow { stroke-dasharray: 14 86; animation: glow 8s linear infinite }
+@keyframes glow { to { stroke-dashoffset: -100 } }
+.pulse { animation: pulse 2s ease-in-out infinite alternate }
+@keyframes pulse { to { opacity: .4 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .motion { display: none } }</style>
+<rect x=".5" y=".5" width="414" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect class="glow" x="1.5" y="1.5" width="412" height="147" rx="11" fill="none" stroke="#10b981" stroke-width="2" pathLength="100" style="animation-delay:-5.2s"/>
+<text x="22" y="36" fill="#10b981" font-size="18" font-weight="700">market-ai-dashboard</text>
+<text x="22" y="62" fill="#e6edf3" font-size="14">📊 Interactive dashboard for Borsa İstanbul and</text>
+<text x="22" y="82" fill="#e6edf3" font-size="14">global markets.</text>
+<circle class="pulse" cx="27" cy="128" r="5" fill="#663399"/><text x="40" y="133" fill="#8b949e" font-size="13">CSS</text><text x="393" y="133" fill="#8b949e" font-size="13" text-anchor="end">Updated Oct 2026</text>
+</svg>

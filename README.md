@@ -1,51 +1,45 @@
 <div align="center">
-  <h1>Hi there, I'm Rıfat! 👋</h1>
-  <h3><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=24&pause=1000&color=10B981&center=true&vCenter=true&width=500&lines=Data+Scientist;Computer+Engineering+@+IZTECH;Full-Stack+Developer;Always+Learning" alt="Typing SVG" /></a></h3>
-  
-  <br/>
-  
-  <!-- Animated coding GIF -->
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
+  <img src="assets/header.svg" width="100%" alt="Rıfat Gürer Solak - Data Scientist, Computer Engineering @ IZTECH, Full-Stack Developer" />
 </div>
 
 <br/>
 
 ## 🚀 About Me
-- 🔭 I’m currently a **Computer Engineering 2nd Grade** student at **IZTECH**.
-- 💻 I'm passionate about **Data Science**, Machine Learning, and building intelligent web applications.
-- 🤝 Let's connect on **[LinkedIn](https://www.linkedin.com/in/rifat-gürer-solak-246b35398/)**!
-- 📫 Or reach me via email: **rifatsolak@std.iyte.edu.tr**
+<div align="center">
+  <img src="assets/about.svg" width="100%" alt="2nd-year Computer Engineering student at IZTECH, passionate about Data Science, Machine Learning, and building intelligent web applications" />
+  <a href="https://www.linkedin.com/in/rifat-gürer-solak-246b35398/"><img src="assets/linkedin.svg" width="49%" alt="LinkedIn" /></a>
+  <a href="mailto:rifatsolak@std.iyte.edu.tr"><img src="assets/email.svg" width="49%" alt="Email: rifatsolak@std.iyte.edu.tr" /></a>
+</div>
+
+<br/>
 
 ## 🛠️ Tech Stack & Skills
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="assets/skills.svg" width="100%" alt="Python, Pandas, scikit-learn, Java, PostgreSQL, Git, TypeScript, JavaScript, React, Node.js, HTML5, CSS3" />
 </div>
 
 <br/>
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Shocktra&show_icons=true&theme=radical&hide_border=true" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Shocktra&layout=compact&theme=radical&hide_border=true" />
+  <img src="assets/stats.svg" width="100%" alt="GitHub stats" />
+  <img src="assets/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </div>
 
 <br/>
 
 ## 💡 Recent Projects
-- [**Spotify Music Clustering Analysis**](https://github.com/Shocktra/spotify-clustering-analysis) - 🎵 Unsupervised Machine Learning (K-Means & PCA) to cluster songs based on audio features.
-- [**Market Predictor - Time Series Analysis**](https://github.com/Shocktra/market-predictor-time-series) - 📈 Stock market price prediction using historical data and Linear Regression.
-- [**Sentiment Analysis on Movie Reviews**](https://github.com/Shocktra/sentiment-analysis-reviews) - 🎭 NLP model using TF-IDF and Naive Bayes to classify text sentiment.
-- [**GitHub Habits Analyzer**](https://github.com/Shocktra/github-habits-analyzer) - A React app to analyze your GitHub activity and language distribution.
-- [**Personal Finance Dashboard**](https://github.com/Shocktra/personal-finance-dashboard) - A modern, secure CSV parser and dashboard for financial analytics.
-- [**Teyvat Optimizer (Genshin)**](https://github.com/Shocktra/genshin-optimizer) - ⚔️ A React/Vite application to calculate optimal stats, weapons, and artifacts for all 128 characters using the Enka.Network API.
+<!-- PROJECTS:START -->
+<div align="center">
+  <a href="https://github.com/Shocktra/valorant-sens-finder"><img src="assets/project-valorant-sens-finder.svg" width="49%" alt="valorant-sens-finder: 🎯 Browser aim trainer that finds your best Valorant sensitivity with flick and tracking tests." /></a>
+  <a href="https://github.com/Shocktra/sentiment-analysis-reviews"><img src="assets/project-sentiment-analysis-reviews.svg" width="49%" alt="sentiment-analysis-reviews: 🎭 Movie review sentiment classifier using TF-IDF and Naive Bayes." /></a>
+  <a href="https://github.com/Shocktra/spotify-clustering-analysis"><img src="assets/project-spotify-clustering-analysis.svg" width="49%" alt="spotify-clustering-analysis: 🎵 Unsupervised learning (K-Means &amp; PCA) to cluster songs by audio features." /></a>
+  <a href="https://github.com/Shocktra/market-predictor-time-series"><img src="assets/project-market-predictor-time-series.svg" width="49%" alt="market-predictor-time-series: 📈 Stock price prediction using historical data and linear regression." /></a>
+  <a href="https://github.com/Shocktra/market-ai-dashboard"><img src="assets/project-market-ai-dashboard.svg" width="49%" alt="market-ai-dashboard: 📊 Interactive dashboard for Borsa İstanbul and global markets." /></a>
+  <a href="https://github.com/Shocktra/genshin-optimizer"><img src="assets/project-genshin-optimizer.svg" width="49%" alt="genshin-optimizer: A React/Vite application to calculate optimal stats, weapons, and artifacts for all Genshin Impact characters." /></a>
+</div>
+<!-- PROJECTS:END -->
+
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="" />

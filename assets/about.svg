@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-label="2nd-year Computer Engineering student at IZTECH Data Science, Machine Learning, intelligent web applications Let&#x27;s connect! Links are right below." font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<style>
+.mono { font-family: Consolas, Menlo, 'DejaVu Sans Mono', monospace }
+@keyframes type { from { transform: translateX(0) } to { transform: translateX(var(--w)) } }
+@keyframes typing { from, to { opacity: 1 } }
+@keyframes appear { from { opacity: 0 } }
+.cursor { animation: blink 1.1s steps(1) infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .motion { display: none } }</style>
+<rect x=".5" y=".5" width="849" height="249" rx="12" fill="#0d1117" stroke="#30363d"/>
+<clipPath id="frame"><rect x="1" y="1" width="848" height="248" rx="11"/></clipPath>
+<g clip-path="url(#frame)"><rect width="850" height="36" fill="#161b22"/>
+<circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+<circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+<circle cx="64" cy="18" r="6" fill="#27c93f"/>
+<text x="425.0" y="23" fill="#8b949e" font-size="13" text-anchor="middle">rifat@iztech: ~</text>
+<text class="mono" x="30" y="66" fill="#10b981" font-size="16" textLength="72">$ whoami</text><g style="--w:72px;transform:translateX(72px);animation:type 0.28s steps(8) 0.50s backwards"><rect x="30" y="48" width="850" height="26" fill="#0d1117"/><rect x="31" y="52" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 0.28s 0.50s"/></g>
+<text class="mono" x="30" y="94" fill="#e6edf3" font-size="16" textLength="423">2nd-year Computer Engineering student at IZTECH</text><g style="--w:423px;transform:translateX(423px);animation:type 1.65s steps(47) 1.13s backwards"><rect x="30" y="76" width="850" height="26" fill="#0d1117"/><rect x="31" y="80" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 1.65s 1.13s"/></g>
+<text class="mono" x="30" y="122" fill="#10b981" font-size="16" textLength="171">$ cat interests.txt</text><g style="--w:171px;transform:translateX(171px);animation:type 0.67s steps(19) 3.12s backwards"><rect x="30" y="104" width="850" height="26" fill="#0d1117"/><rect x="31" y="108" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 0.67s 3.12s"/></g>
+<text class="mono" x="30" y="150" fill="#e6edf3" font-size="16" textLength="540">Data Science, Machine Learning, intelligent web applications</text><g style="--w:540px;transform:translateX(540px);animation:type 2.10s steps(60) 4.14s backwards"><rect x="30" y="132" width="850" height="26" fill="#0d1117"/><rect x="31" y="136" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 2.10s 4.14s"/></g>
+<text class="mono" x="30" y="178" fill="#10b981" font-size="16" textLength="126">$ ./connect.sh</text><g style="--w:126px;transform:translateX(126px);animation:type 0.49s steps(14) 6.59s backwards"><rect x="30" y="160" width="850" height="26" fill="#0d1117"/><rect x="31" y="164" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 0.49s 6.59s"/></g>
+<text class="mono" x="30" y="206" fill="#e6edf3" font-size="16" textLength="333">Let&#x27;s connect! Links are right below.</text><g style="--w:333px;transform:translateX(333px);animation:type 1.30s steps(37) 7.43s backwards"><rect x="30" y="188" width="850" height="26" fill="#0d1117"/><rect x="31" y="192" width="8" height="18" fill="#10b981" opacity="0" style="animation:typing 1.30s 7.43s"/></g>
+<g style="animation:appear .01s 9.08s backwards"><text class="mono" x="30" y="234" fill="#10b981" font-size="16">$</text><rect class="cursor" x="48" y="220" width="8" height="18" fill="#10b981"/></g></g>
+</svg>
